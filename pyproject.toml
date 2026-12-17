@@ -1,0 +1,20 @@
+[project]
+name = "piscine-data-science"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pandas-stubs>=3.1.2.261202",
+    "plotly>=7.2.0",
+    "psycopg[binary]>=3.3.10",
+    "scikit-learn>=1.10.0",
+]
+
+[dependency-groups]
+dev = [
+    "pandas-stubs>=3.1.2.261202",
+]
